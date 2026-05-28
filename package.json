@@ -1,0 +1,13 @@
+{
+  "name": "ai-cli-bot",
+  "version": "1.0.0",
+  "description": "AI-Powered QA CLI Bot for Intern Training",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.3",
+    "dotenv": "^16.4.5"
+  }
+}
